@@ -1,3 +1,18 @@
+/* Neutralize Bootstrap 2's fixed-pixel grid so the content
+   column truly centers on any screen width */
+.container
+{
+    width: auto !important;
+    max-width: 900px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+.span8.offset2
+{
+    width: auto !important;
+    margin-left: 0 !important;
+    float: none !important;
+}
 body
 {
     background: #eeeeee;
