@@ -91,6 +91,22 @@ body
     color: #c00;
     font-size: 0.9em;
 }
+.profile-interests
+{
+    color: #666;
+    font-size: 0.95em;
+}
+.research-list li
+{
+    margin-bottom: 6px;
+}
+.featured h5
+{
+    font-size: 15px;
+    color: #444;
+    margin-top: 14px;
+    margin-bottom: 6px;
+}
 
 
 /* Blog styles */
@@ -123,4 +139,11 @@ body
 .blog-post p
 {
     margin-bottom: 15px;
+}
+
+/* Keep the fixed top nav compact so it fits on one line */
+.navbar .nav > li > a
+{
+    padding-left: 12px;
+    padding-right: 12px;
 }
